@@ -44,6 +44,8 @@ Users can register, upload PDFs, select documents, ask questions, and revisit pr
 
 ## System Architecture
 
+![SmartDocs AI Architecture](mermaid-diagram.png)
+
 ```text
                  User
                    |
